@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Example Mail
   m_EditorClassIdentifier: 
   mailFolder: 0
-  subject: Sample Mail
-  from: hamburgers@mail.com
-  fromName: Butters Stotch
-  to: to@mail.com
+  subject: Suspicious Activity
+  from: bigbanking@mail.com
+  fromName: big bank
+  to: GerryAtric@mail.com
   time: 11:28 AM
-  date: 15 Jan, 2022
+  date: 15 Jan, 2026
   contactImage: {fileID: 0}
   useCustomContent: 0
   mailContent: "This is just a sample mail created from a mail item. You can add
