@@ -31,9 +31,9 @@ namespace Michsky.DreamOS
         // Helpers
         RectTransform rect;
         CanvasGroup cg;
+        ContentSizeFitter csf;
         Vector2 rectHelper;
         bool isInitialized = false;
-        bool isFitterInitialized = false;
         [HideInInspector] public bool isOn = false;
 
         public enum AnimationMode { Scale, Horizontal, Vertical }
@@ -66,6 +66,7 @@ namespace Michsky.DreamOS
         {
             if (rect == null) { rect = GetComponent<RectTransform>(); }
             if (cg == null) { cg = GetComponent<CanvasGroup>(); }
+            if (csf == null) { csf = GetComponent<ContentSizeFitter>(); }
             if (startBehaviour == StartBehaviour.Disabled || startBehaviour == StartBehaviour.Static) { rectHelper = rect.sizeDelta; }
 
             isInitialized = true;
@@ -73,7 +74,17 @@ namespace Michsky.DreamOS
 
         public void ResetFitterData()
         {
-            isFitterInitialized = false;
+            RecalculateFitter();
+        }
+
+        public void RecalculateFitter()
+        {
+            if (csf == null) { return; }
+
+            csf.enabled = true;
+            LayoutRebuilder.ForceRebuildLayoutImmediate(rect);
+            rectHelper = rect.sizeDelta;
+            csf.enabled = false;
         }
 
         public void Animate()
@@ -86,11 +97,10 @@ namespace Michsky.DreamOS
         {
             gameObject.SetActive(true);
 
-            if (fitterMode && !isFitterInitialized)
+            if (fitterMode)
             {
                 cg.alpha = 0;
-                StartCoroutine("InitFitter");
-                return;
+                RecalculateFitter();
             }
 
             if (animationMode == AnimationMode.Scale && cg != null)
@@ -144,18 +154,6 @@ namespace Michsky.DreamOS
 
             isOn = false;
             onDisable.Invoke();
-        }
-
-        IEnumerator InitFitter()
-        {
-            yield return new WaitForSecondsRealtime(0.04f);
-
-            ContentSizeFitter csf = GetComponent<ContentSizeFitter>();
-            csf.enabled = false;
-
-            rectHelper = rect.sizeDelta;
-            isFitterInitialized = true;
-            PlayIn();
         }
 
         IEnumerator ScaleIn()
