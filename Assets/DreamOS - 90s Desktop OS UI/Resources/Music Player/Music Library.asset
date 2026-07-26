@@ -18,7 +18,7 @@ MonoBehaviour:
   - musicTitle: awesome
     artistTitle: Awesome A, sqvishycat
     albumTitle: 
-    musicClip: {fileID: 8300000, guid: aa711a2f85c3088498f63d97b1a70f6e, type: 3}
+    musicClip: {fileID: 8300000, guid: aa005a7567d3a6546ae0be344a53b1d2, type: 3}
     musicCover: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
     excludeFromLibrary: 0
     isModContent: 0
