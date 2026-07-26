@@ -13,33 +13,19 @@ MonoBehaviour:
   m_Name: Music Library
   m_EditorClassIdentifier: 
   coverImage: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
-  playlistName: Library
+  playlistName: My Beats
   playlist:
-  - musicTitle: Anemo
-    artistTitle: Alexander Nakarada
-    albumTitle: Anemo
-    musicClip: {fileID: 8300000, guid: c7eab1eeb7e0527408ad9880ad60ed66, type: 3}
+  - musicTitle: awesome
+    artistTitle: Awesome A, sqvishycat
+    albumTitle: 
+    musicClip: {fileID: 8300000, guid: aa711a2f85c3088498f63d97b1a70f6e, type: 3}
     musicCover: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
     excludeFromLibrary: 0
     isModContent: 0
-  - musicTitle: Deck the Halls
-    artistTitle: Alexander Nakarada
-    albumTitle: Deck the Halls
-    musicClip: {fileID: 8300000, guid: 8297c7db6d0f38646b652472f34f5c04, type: 3}
-    musicCover: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
-    excludeFromLibrary: 0
-    isModContent: 0
-  - musicTitle: Silent Night
-    artistTitle: Alexander Nakarada
-    albumTitle: Silent Night
-    musicClip: {fileID: 8300000, guid: c95c78ef30d4a20419b21affb74adb80, type: 3}
-    musicCover: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
-    excludeFromLibrary: 0
-    isModContent: 0
-  - musicTitle: Talking With You
-    artistTitle: Artificial Music
-    albumTitle: Talking With You
-    musicClip: {fileID: 8300000, guid: 85e2036ad33791446904cb815b5dfdbd, type: 3}
+  - musicTitle: epic
+    artistTitle: Ivan Newton, sqvishycat
+    albumTitle: 
+    musicClip: {fileID: 8300000, guid: ecab47e7ebaedc64db6d06a6953b4ab6, type: 3}
     musicCover: {fileID: 21300000, guid: e016116aeefa92f46ba680ddeefa08a9, type: 3}
     excludeFromLibrary: 0
     isModContent: 0
